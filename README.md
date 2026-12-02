@@ -46,6 +46,7 @@ Made by David for [BadMovies.co](https://badmovies.co), a community that watches
 - Every item is its own click-through window: drag it on your real screen (**🖱 Move**) or on the **Layout** map, resize it, and change its font, colour, size, outline, background and opacity. Text shrinks to fit the box
 - One button, or a hotkey (default **Ctrl+Alt+I**), shows or hides them all. **Stop all** only stops clips
 - **🔶 What's VLC playing?** reads the VLC window and looks the movie up for you (picks it automatically when the title and year match)
+- **Layouts**: keep several sets of on-screen items (for example *Streaming*, *Review*, *Minimal*) and switch between them with the Layout menu for the same movie. New, Duplicate, Rename and Delete are beside it; an optional **Next layout** hotkey in Settings cycles them live
 - Switch movies any time; everything on screen updates. Recent movies are kept below the search
 
 ### Video optimizer
@@ -119,6 +120,7 @@ Audio is kept (use **Mute** per clip if you only want the picture).
 
 | Version | Highlights |
 |---|---|
+| **0.12.0** | 🗂 **Layouts** in Movie Info: several named sets of on-screen items, switch per movie or with a hotkey |
 | **0.11.0** | 🔶 **What's VLC playing?** button in Movie Info: looks up the movie VLC is playing |
 | **0.10.1** | Fixed movie search results not showing |
 | **0.10.0** | 🎬 **Movie Info** tab: TMDB search, poster and details as movable on-screen widgets; new **Settings** tab for your TMDB key |
