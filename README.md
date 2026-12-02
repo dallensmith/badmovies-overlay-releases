@@ -45,6 +45,7 @@ Made by David for [BadMovies.co](https://badmovies.co), a community that watches
 - Show any of: poster, title, title + year, tagline, plot summary, rating, runtime, genres, director, cast, release date, studio, budget, box office, age rating, or your own text using fill-ins like `{title}` and `{year}`
 - Every item is its own click-through window: drag it on your real screen (**🖱 Move**) or on the **Layout** map, resize it, and change its font, colour, size, outline, background and opacity. Text shrinks to fit the box
 - One button, or a hotkey (default **Ctrl+Alt+I**), shows or hides them all. **Stop all** only stops clips
+- **🔶 What's VLC playing?** reads the VLC window and looks the movie up for you (picks it automatically when the title and year match)
 - Switch movies any time; everything on screen updates. Recent movies are kept below the search
 
 ### Video optimizer
@@ -118,6 +119,8 @@ Audio is kept (use **Mute** per clip if you only want the picture).
 
 | Version | Highlights |
 |---|---|
+| **0.11.0** | 🔶 **What's VLC playing?** button in Movie Info: looks up the movie VLC is playing |
+| **0.10.1** | Fixed movie search results not showing |
 | **0.10.0** | 🎬 **Movie Info** tab: TMDB search, poster and details as movable on-screen widgets; new **Settings** tab for your TMDB key |
 | **0.9.0** | 🎞 **GIF support**: add GIFs as clips (converted to looping MP4 on import) |
 | **0.8.1** | 📷 **Choose the tile picture**: pick any frame (optionally with the key colour cut out) so clips are easy to tell apart on the board |
