@@ -39,6 +39,14 @@ Made by David for [BadMovies.co](https://badmovies.co), a community that watches
 - Works across multiple monitors; each clip remembers its display
 - Per-clip **opacity**, **volume**, **mute** and **loop until stopped**
 
+### Movie info on screen (TMDB)
+- New **Movie Info** tab: search any movie by title (and year), click the poster, and its poster and details are saved in your library, so they work offline afterwards
+- **Settings** tab: paste your free [TMDB](https://www.themoviedb.org/settings/api) API key once (stored on your PC only, encrypted by Windows)
+- Show any of: poster, title, title + year, tagline, plot summary, rating, runtime, genres, director, cast, release date, studio, budget, box office, age rating, or your own text using fill-ins like `{title}` and `{year}`
+- Every item is its own click-through window: drag it on your real screen (**🖱 Move**) or on the **Layout** map, resize it, and change its font, colour, size, outline, background and opacity. Text shrinks to fit the box
+- One button, or a hotkey (default **Ctrl+Alt+I**), shows or hides them all. **Stop all** only stops clips
+- Switch movies any time; everything on screen updates. Recent movies are kept below the search
+
 ### Video optimizer
 - **⚡ Optimize this clip**, **⚡ Optimize all**, or let it happen automatically when clips are added (on by default, switch off in 📁 Library)
 - Re-encodes to the format the app plays best: H.264 video (near-lossless quality) and AAC audio in an MP4, constant frame rate, capped at 1920 px wide. Usually much smaller than the original and fixes files that misbehave (odd sizes, variable frame rate, HEVC / MKV that the player can't decode)
@@ -110,6 +118,7 @@ Audio is kept (use **Mute** per clip if you only want the picture).
 
 | Version | Highlights |
 |---|---|
+| **0.10.0** | 🎬 **Movie Info** tab: TMDB search, poster and details as movable on-screen widgets; new **Settings** tab for your TMDB key |
 | **0.9.0** | 🎞 **GIF support**: add GIFs as clips (converted to looping MP4 on import) |
 | **0.8.1** | 📷 **Choose the tile picture**: pick any frame (optionally with the key colour cut out) so clips are easy to tell apart on the board |
 | **0.8.0** | 🖥 **Position on screen** map in the editor (drag/resize live), **Fullscreen** and **Fit screen** buttons, simpler Where-on-screen panel |
@@ -129,6 +138,6 @@ Every version is listed under [Releases](../../releases) with its installer.
 
 ## About
 
-Bad Movies Overlay is a companion to the Bad Movies Soundboard and is built with Electron. The source code is private; this repository only hosts the installers and release notes.
+Bad Movies Overlay is a companion to the Bad Movies Soundboard and is built with Electron. Movie data and posters come from TMDB; this product uses the TMDB API but is not endorsed or certified by TMDB. The source code is private; this repository only hosts the installers and release notes.
 
 Questions, bugs or ideas? Tell David on the BadMovies.co community.
